@@ -1,5 +1,6 @@
-// BUG: does not handle null/undefined input
+// Fixed: handle null/undefined input
 export function formatDate(date) {
+  if (!date) return 'Invalid Date';
   return date.toISOString().split('T')[0];
 }
 
